@@ -13,7 +13,7 @@ export const styles = StyleSheet.create({
   header: {
     backgroundColor: colors.blue[300],
     width: "100%",
-    height: 120,
+    height: 100,
     justifyContent: "flex-end",
     alignItems: "center",
     paddingBottom: 10,

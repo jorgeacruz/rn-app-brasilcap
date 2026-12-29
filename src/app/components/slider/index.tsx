@@ -5,7 +5,7 @@ import Swiper from "react-native-swiper";
 export default function Carroussel() {
   return (
     <View style={styles.container}>
-      <Swiper autoplay autoplayTimeout={6.5}>
+      <Swiper autoplay autoplayTimeout={6.5} activeDotColor="transparent">
         <View style={{ height: 300 }}>
           <Image source={require("../../assets/b1.png")} style={styles.Image} />
           <Text style={styles.title}>Cada título é uma chance de</Text>
